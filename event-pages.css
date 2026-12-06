@@ -15,6 +15,62 @@
 .event-banner .garba-graphic-text i { font-size:1.1em; }
 
 /* Event details */
+.gala-countdown {
+    text-align: center;
+    background-color: #e8eff8;
+    color: #355d8a;
+    padding: 40px 20px;
+    border-radius: 12px;
+    margin: 30px auto;
+}
+
+.gala-countdown h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #203e63;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.countdown-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 90px;
+}
+
+.countdown-box span {
+    font-size: 40px;
+    font-weight: bold;
+    color: #294f80;
+}
+
+.countdown-box p {
+    font-size: 14px;
+    color: #355d8a;
+    margin: 5px 0 0;
+}
+
+@media screen and (max-width: 600px) {
+    .gala-countdown h2 {
+        font-size: 24px;
+    }
+
+    .countdown-box {
+        min-width: 60px;
+        padding: 12px;
+    }
+
+    .countdown-box span {
+        font-size: 28px;
+    }
+}
 .event-information { padding-top:55px; padding-bottom:95px; }
 .event-info-heading h2, .event-detail-grid h2, .event-gallery h2 { font-family:var(--serif); font-size:clamp(40px,5vw,65px); font-weight:400; letter-spacing:-.04em; line-height:1.1; margin:20px 0 40px; }
 .event-information h2 em, .event-gallery h2 em { color:var(--mid-blue); font-weight:400; }
